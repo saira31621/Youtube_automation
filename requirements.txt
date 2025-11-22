@@ -1,16 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 wheel
 termcolor
 schedule
-TTS
 prettytable
 webdriver_manager
 selenium_firefox
 selenium
+undetected_chromedriver
 g4f
 moviepy
+imageio>=2.37.0
+imageio-ffmpeg>=0.6.0
 Pillow==9.5.0
 yagmail
 assemblyai
 srt_equalizer
-undetected_chromedriver
 platformdirs
+torch==2.2.1+cpu
+TTS==0.22.0
